@@ -1,8 +1,8 @@
 {
-  "version": "2.41.2",
-  "buildId": "6477684595884032",
+  "version": "2.43.1",
+  "buildId": "4643048328658944",
   "hashes": {
-    "x86_64-linux": "sha256-vJIGSXV4mq6f7TBcxGY1H8lLd6A36rjX/YfRER113Y4=",
-    "aarch64-linux": "sha256-ZFHrtCbfwqvTxqhAwXkeivNe/zVGPJMi8s8244HqDTE="
+    "x86_64-linux": "sha256-Ku1ZvFvoxQ32s7dQC6ebhz3M132AhgbofOVPGXHM5Eo=",
+    "aarch64-linux": "sha256-eKc2d2F0IJxHzAALUk4K32m/PrV3F4YwpYrc/BcL0xE="
   }
 }
